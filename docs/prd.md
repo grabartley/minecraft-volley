@@ -6,7 +6,7 @@ This document says **what Volley is**: which player goals it serves, who is allo
 
 It holds **no status**. Nothing here says what is built, in progress, or blocked, and no issue is linked as a progress pointer. Progress lives on the project board. A requirement belongs here whether it shipped a year ago or has not been started, because both are equally part of what the mod is. If merging a pull request would require editing this document, something in it is status and should be taken out.
 
-It changes when requirements change, or when a requirement turns out to be unclear. It is not a plan and not a design document. The reasoning behind each architectural choice lives in [`adr/`](adr/), the engineering rules every mod in this family follows live in [`standards.md`](standards.md), and the acceptance criteria for a given piece of work live on its issue.
+It changes when requirements change, or when a requirement turns out to be unclear. It is not a plan and not a design document. The reasoning behind each architectural choice lives in [`adr/`](adr/), the engineering rules every mod in this family follows live in the [shared mod standards](https://github.com/grabartley/grabartley-plugins/blob/main/plugins/minecraft-modding/standards.md), and the acceptance criteria for a given piece of work live on its issue.
 
 ---
 
@@ -1274,5 +1274,5 @@ This document holds none of the following, deliberately.
 | What is built, in progress, or blocked | The project board |
 | Acceptance criteria for a specific piece of work | That work's issue |
 | Why a decision was made, and what was given up for it | [`adr/`](adr/) |
-| The engineering rules every mod in this family follows | [`standards.md`](standards.md) |
+| The engineering rules every mod in this family follows | The [shared mod standards](https://github.com/grabartley/grabartley-plugins/blob/main/plugins/minecraft-modding/standards.md) |
 | How to install, configure, and use the mod as a player | [`../README.md`](../README.md) |

@@ -4,7 +4,7 @@ These records capture **why** Volley is built the way it is. They are not specif
 
 A record is historical. When a decision changes, add a new record superseding the old one rather than editing it, so the reasoning behind the original choice is not lost. The one edit an existing record may take is a pointer to the record that supersedes or revises it, in its header and beside any consequence that no longer holds, because a reader who lands on a stale conclusion by search has no other way to find the record that moved it.
 
-Shared engineering standards across all the mods in this family live in [`../standards.md`](../standards.md).
+The engineering standards for every mod in this family are the [shared mod standards](https://github.com/grabartley/grabartley-plugins/blob/main/plugins/minecraft-modding/standards.md).
 
 | Record | Decision |
 |---|---|
@@ -54,6 +54,7 @@ Shared engineering standards across all the mods in this family live in [`../sta
 | [0044](0044-a-linter-forbids-comments-rather-than-a-formatter-stripping-them.md) | A linter forbids comments rather than a formatter stripping them |
 | [0045](0045-the-rename-to-volley-is-a-clean-break.md) | The rename to Volley is a clean break |
 | [0046](0046-the-command-tree-is-built-from-the-catalog-alone.md) | The command tree is built from the option catalog alone |
+| [0047](0047-a-rule-over-every-arrow-is-an-audit.md) | A rule over every arrow is an audit |
 
 ## Writing A New Record
 
